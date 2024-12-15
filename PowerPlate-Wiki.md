@@ -20,7 +20,6 @@ PowerPlate integrates user-specific inputs such as age, activity level, gym time
 - **Recipe Suggestions:** Provide recipes tailored to the user’s available ingredients.  
 - **Nutrition Tracking:** Track daily macros, protein, and overall nutrient intake.  
 - **Profile Management:** Allow users to upload and edit profile photos securely.  
-- **A/B Testing:** Use Firebase to optimize features for user engagement.  
 
 ### **Technologies Used:**  
 - **Languages:** Dart (Flutter)  
@@ -83,3 +82,23 @@ Each document includes metadata for easy querying and filtering, e.g., `createdA
 
 ### **JSON Schema:**  
 
+## E. Metrics
+
+### **Metrics Description (HEART Framework):**  
+1. **Happiness**: User satisfaction with generated meal plans.  
+2. **Engagement**: Frequency of app usage.  
+3. **Adoption**: Number of new users signing up weekly.  
+4. **Retention**: Percentage of users returning after a month.  
+5. **Task Success**: Number of successfully completed meal plans or recipes.  
+
+---
+
+## F. API Documentation
+
+### **Purpose:**  
+Document APIs and cloud functions, including endpoints, request methods, and authentication mechanisms.
+
+### **API Endpoints:**  
+
+
+### **Request and Response Formats:**  

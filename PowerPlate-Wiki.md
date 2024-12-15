@@ -1,5 +1,3 @@
-# PowerPlate Wiki
-
 ![Alt Text](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/Group_10.png)
 
 Welcome to the **PowerPlate** documentation! This Wiki contains all the information developers need to understand, set up, and maintain the PowerPlate app.

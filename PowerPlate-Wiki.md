@@ -30,3 +30,56 @@ PowerPlate integrates user-specific inputs such as age, activity level, gym time
 - **Design:** Figma  
 
 ---
+
+## B. Architecture
+
+### **Purpose:**  
+This section outlines the structure of the PowerPlate app, covering both frontend and backend components.
+
+### **Architecture Diagram:**  
+![Architecture Diagram](link_to_image)  
+*(A visual representation of how the frontend, backend, and third-party integrations interact.)*
+
+### **Frontend Architecture:**  
+- **Framework:** Flutter  
+- **Structure:**  
+  - Screens for each feature (e.g., Home, Diet Plan, Recipes)  
+  - Reusable components in the `widgets/` directory  
+  - Navigation handled via `Navigator` with clear routing for modularity  
+
+### **Backend Architecture:**  
+- **Firebase Authentication:** Secure login and sign-up methods (email/password, OAuth).  
+- **Firestore Database:** Centralized data storage for user profiles, diet plans, and recipes.  
+- **Cloud Functions:** Serverless functions for recipe generation and nutrient analysis.  
+- **Google Analytics:** Collect user behavior metrics to improve user experience.  
+
+---
+
+## C. UX Flow
+
+### **Purpose:**  
+Detailing how users navigate and interact with PowerPlate for seamless experiences.
+
+### **Wireframes:**  
+*(Sketches of screens including Home, Profile, Meal Plan, and Recipes)*  
+
+### **App Screen Flow:**  
+*(A flowchart depicting user interactions and transitions, e.g., Sign-In → Home → Meal Plan → Recipe Details.)*  
+
+---
+
+## D. Database Schema
+
+### **Purpose:**  
+Define the structure of the Firestore database used in PowerPlate.
+
+### **Database Diagram:**  
+*(Visual representation of collections and their relationships.)*
+
+### **Collections and Documents:**  
+
+### **Fields and Data Types:**  
+Each document includes metadata for easy querying and filtering, e.g., `createdAt` (Timestamp).
+
+### **JSON Schema:**  
+

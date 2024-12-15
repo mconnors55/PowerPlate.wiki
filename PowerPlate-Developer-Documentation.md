@@ -19,7 +19,7 @@ PowerPlate integrates user-specific inputs such as age, activity level, gym time
 - **Custom Diet Plans:** Generate diets based on user data like goals and preferences.  
 - **Recipe Suggestions:** Provide recipes tailored to the user’s available ingredients.  
 - **Nutrition Tracking:** Track daily macros, protein, and overall nutrient intake.  
-- **Profile Management:** Allow users to upload and edit profile photos securely.  
+- **Profile Management:** Allow users edit their meals and profile.  
 
 ### **Technologies Used:**  
 - **Languages:** Dart (Flutter)  
@@ -44,7 +44,7 @@ This section outlines the structure of the PowerPlate app, covering both fronten
 - **Structure:**  
   - Screens for each feature (e.g., Home, Diet Plan, Recipes)  
   - Reusable components in the `widgets/` directory  
-  - Navigation handled via `Navigator` with clear routing for modularity  
+  - Navigation handled via the Navigation Bar with clear routing for modularity  
 
 ### **Backend Architecture:**  
 - **Firebase Authentication:** Secure login and sign-up methods (email/password, OAuth).  
@@ -99,3 +99,6 @@ Document APIs and cloud functions, including endpoints, request methods, and aut
 
 ### **API Endpoints:**  
 
+---
+
+## G. Backend Services

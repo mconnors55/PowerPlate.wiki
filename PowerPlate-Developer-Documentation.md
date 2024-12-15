@@ -78,7 +78,6 @@ Define the structure of the Firestore database used in PowerPlate.
 ### **Collections and Documents:**  
 
 ### **Fields and Data Types:**  
-Each document includes metadata for easy querying and filtering, e.g., `createdAt` (Timestamp).
 
 ### **JSON Schema:**  
 
@@ -100,5 +99,3 @@ Document APIs and cloud functions, including endpoints, request methods, and aut
 
 ### **API Endpoints:**  
 
-
-### **Request and Response Formats:**  

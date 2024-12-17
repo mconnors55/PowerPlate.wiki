@@ -108,7 +108,7 @@ API used for the app: https://www.edamam.com/
 Detail the configuration and usage of various backend services integrated into the app.
 
 ### **Authentication and Cloud Functions**  
-![frontendarch.png](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/frontendarch.png)
+![backendarch.png](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/backendarch.png)
 
 ### **Database Security**  
 *To be added*: Description of Firestore security rules and how they are set.

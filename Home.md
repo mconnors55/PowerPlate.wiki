@@ -65,12 +65,6 @@ Detail the structure of the Firestore database used in the app.
 ![schema4.png](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/schema4.png)
 ![schema5.png](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/schema5.png)
 
-### **Collections and Documents**  
-*To be added*: Description of each collection and the structure of its documents.
-
-### **Fields and Data Types**  
-*To be added*: Details of the fields within each document, including data types and relationships.
-
 ### **JSON Schema**  
 *To be added*: Definition of the JSON schema following the 305Soft standard.
 
@@ -84,18 +78,21 @@ Outline how app performance and user engagement are measured.
 ### **Metrics Description (HEART Framework)**  
 ![heartframe.png](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/heartframe.png)
 
-### **Metrics Collection**  
-![googlelytics.png](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/googlelytics.png)
+### **Metrics Collection** 
+using google analytics
 
+![googlelytics.png](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/googlelytics.png)
 ---
 
 ## **F. API Documentation**
 
 ### **Purpose**  
 Document the Web APIs and cloud functions used by the app.
+API used for the app: https://www.edamam.com/ 
 
 ### **API Endpoints**  
-*To be added*: List of API endpoints with descriptions of their purpose.
+![API1.png](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/API1.png)
+![API2.png](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/API2.png)
 
 ### **Request and Response Formats**  
 *To be added*: Details of the expected request and response formats, including headers, parameters, and body content.

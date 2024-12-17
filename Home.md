@@ -44,7 +44,9 @@ Detail the structure and components of the app, both frontend and backend.
 Describe the user experience flow, including navigation and interaction within the app.
 
 ### **Wireframes**  
-*To be added*: Visual sketches of app screens, including login, profile, recipe generator, and tracking screens.
+![pageflow1.png](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/pageflow1.png)
+![pageflow2.png](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/pageflow2.png)
+![pageflow3.png](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/pageflow3.png)
 
 ### **App Screen Flow**  
 *To be added*: Flowchart showing the sequence of user interactions and transitions between screens.

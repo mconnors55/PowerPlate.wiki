@@ -25,13 +25,16 @@ PowerPlate is an app designed to help users set and track their dietary goals, i
 Detail the structure and components of the app, both frontend and backend.
 
 ### **Architecture Diagram**  
-*To be added*: A visual representation of the system architecture, showing the interaction between frontend, backend, and database components.
+
+![logo](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/Arch%20diagram.png)
 
 ### **Frontend Architecture**  
-*To be added*: Overview of the frontend structure, including major components, screens, widgets, and libraries used.
+
+![frontendarch.png](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/frontendarch.png)
 
 ### **Backend Architecture**  
-*To be added*: Overview of the backend structure, including Firebase services, Cloud Functions, and third-party integrations.
+
+![backendarch.png](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/backendarch.png)
 
 ---
 

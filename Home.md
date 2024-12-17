@@ -49,7 +49,7 @@ Describe the user experience flow, including navigation and interaction within t
 ![pageflow3.png](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/pageflow3.png)
 
 ### **App Screen Flow**  
-*To be added*: Flowchart showing the sequence of user interactions and transitions between screens.
+![flowchart.png](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/flowchart.png)
 
 ---
 

@@ -1,13 +1,14 @@
-![Alt Text](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/Screenshot_2024-10-21_at_6.17.08_PM.png)
 # **PowerPlate**
 
+![Alt Text](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/Screenshot_2024-10-21_at_6.17.08_PM.png)
+
 ## **What is PowerPlate?**
-Powerplate is an app designed to help users set and track their dietary goals, including calorie, protein, fat, and other nutritional targets. Users can log their meals and track progress toward their goals. The app also includes a recipe generator that uses AI to suggest recipes based on user-provided keywords.
+PowerPlate is an app designed to help users set and track their dietary goals, including calorie, protein, fat, and other nutritional targets. Users can log their meals and track progress toward their goals. The app also includes a recipe generator that uses AI to suggest recipes based on user-provided keywords.
 
 ## **Main Features:**  
 - **Nutrition Tracking:** Track daily macros, protein, and overall nutrient intake.  
 - **Recipe Suggestions:** Provide recipes tailored to the user’s available ingredients.  
-- **Profile Management:** Allow users edit their meals and profile. 
+- **Profile Management:** Allow users to edit their meals and profile.  
 
 ## **Technologies Used:**  
 - **Languages:** Dart (Flutter)  
@@ -16,4 +17,101 @@ Powerplate is an app designed to help users set and track their dietary goals, i
 - **Analytics:** Google Analytics  
 - **Design:** Figma  
 
- 
+---
+
+## **B. Architecture**
+
+### **Purpose**  
+Detail the structure and components of the app, both frontend and backend.
+
+### **Architecture Diagram**  
+*To be added*: A visual representation of the system architecture, showing the interaction between frontend, backend, and database components.
+
+### **Frontend Architecture**  
+*To be added*: Overview of the frontend structure, including major components, screens, widgets, and libraries used.
+
+### **Backend Architecture**  
+*To be added*: Overview of the backend structure, including Firebase services, Cloud Functions, and third-party integrations.
+
+---
+
+## **C. UX Flow**
+
+### **Purpose**  
+Describe the user experience flow, including navigation and interaction within the app.
+
+### **Wireframes**  
+*To be added*: Visual sketches of app screens, including login, profile, recipe generator, and tracking screens.
+
+### **App Screen Flow**  
+*To be added*: Flowchart showing the sequence of user interactions and transitions between screens.
+
+---
+
+## **D. Database Schema**
+
+### **Purpose**  
+Detail the structure of the Firestore database used in the app.
+
+### **Database Diagram**  
+*To be added*: Visual representation of Firestore collections and documents.
+
+### **Collections and Documents**  
+*To be added*: Description of each collection and the structure of its documents.
+
+### **Fields and Data Types**  
+*To be added*: Details of the fields within each document, including data types and relationships.
+
+### **JSON Schema**  
+*To be added*: Definition of the JSON schema following the 305Soft standard.
+
+---
+
+## **E. Metrics**
+
+### **Purpose**  
+Outline how app performance and user engagement are measured.
+
+### **Metrics Description (HEART Framework)**  
+*To be added*: Metrics for happiness, engagement, adoption, retention, and task success.
+
+### **Metrics Collection**  
+*To be added*: Details on how metrics are tracked, such as using Google Analytics or Firebase Analytics.
+
+---
+
+## **F. API Documentation**
+
+### **Purpose**  
+Document the Web APIs and cloud functions used by the app.
+
+### **API Endpoints**  
+*To be added*: List of API endpoints with descriptions of their purpose.
+
+### **Request and Response Formats**  
+*To be added*: Details of the expected request and response formats, including headers, parameters, and body content.
+
+### **Authentication**  
+*To be added*: Description of the authentication mechanisms used, such as Firebase Authentication.
+
+---
+
+## **G. Backend Services**
+
+### **Purpose**  
+Detail the configuration and usage of various backend services integrated into the app.
+
+### **Authentication**  
+*To be added*: Configuration and usage of Firebase Authentication, including methods like email/password and third-party logins.
+
+### **Cloud Functions**  
+*To be added*: Overview of Cloud Functions, their triggers, functionality, and deployment process.
+
+### **Database Security**  
+*To be added*: Description of Firestore security rules and how they are set.
+
+### **Metrics/Analytics**  
+*To be added*: Explanation of how metrics are collected using backend services like Firebase Analytics.
+
+### **Remote Configuration**  
+*To be added*: Description of configurations controlled by Firebase Remote Config and their use cases.

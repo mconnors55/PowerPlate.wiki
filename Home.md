@@ -22,100 +22,121 @@ PowerPlate is an app designed to help users set and track their dietary goals, i
 ## **B. Architecture**
 
 ### **Purpose**  
-Detail the structure and components of the app, both frontend and backend.
+The architecture section provides a detailed breakdown of the app's structure, including its frontend and backend components.
 
 ### **Architecture Diagram**  
 
 ![logo](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/Arch%20diagram.png)
 
+The architecture diagram highlights the integration of the app's frontend (built with Flutter and FlutterFlow), backend (Firebase services), and third-party APIs.
+
 ### **Frontend Architecture**  
 
 ![frontendarch.png](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/frontendarch.png)
 
+The frontend architecture showcases the Flutter widget hierarchy, UI flows, and state management strategies.
+
 ### **Backend Architecture**  
 
 ![backendarch.png](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/backendarch.png)
+
+The backend architecture outlines Firebase Authentication for user login, Firestore for real-time data storage, and Cloud Functions for handling logic and API interactions.
 
 ---
 
 ## **C. UX Flow**
 
 ### **Purpose**  
-Describe the user experience flow, including navigation and interaction within the app.
+This section explains the app’s user experience flow, illustrating navigation and interaction between app screens.
 
 ### **Wireframes**  
-![pageflow1.png](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/pageflow1.png)
-![pageflow2.png](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/pageflow2.png)
-![pageflow3.png](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/pageflow3.png)
+Wireframes demonstrate the app layout and user interface design.  
+![pageflow1.png](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/pageflow1.png)  
+![pageflow2.png](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/pageflow2.png)  
+![pageflow3.png](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/pageflow3.png)  
 
 ### **App Screen Flow**  
-![flowchart.png](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/flowchart.png)
+![flowchart.png](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/flowchart.png)  
+
+The screen flow diagram maps out user interactions, including onboarding, meal logging, recipe generation, and goal tracking.
 
 ---
 
 ## **D. Database Schema**
 
 ### **Purpose**  
-Detail the structure of the Firestore database used in the app.
+The database schema section describes the structure of the Firestore database used to store user data, recipes, and nutrition goals.
 
 ### **Database Diagram**  
-![schema1.png](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/schema1.png)
-![schema2.png](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/schema2.png)
-![schema3.png](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/schema3.png)
-![schema4.png](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/schema4.png)
-![schema5.png](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/schema5.png)
+Firestore database diagrams illustrate the hierarchical structure:  
+![schema1.png](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/schema1.png)  
+![schema2.png](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/schema2.png)  
+![schema3.png](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/schema3.png)  
+![schema4.png](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/schema4.png)  
+![schema5.png](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/schema5.png)  
 
 ### **JSON Schema**  
-*To be added*: Definition of the JSON schema following the 305Soft standard.
+*To be added*: The JSON schema will follow the 305Soft standard for defining collections and document structures.
 
 ---
 
 ## **E. Metrics**
 
 ### **Purpose**  
-Outline how app performance and user engagement are measured.
+Metrics measure app performance, user engagement, and feature usage to inform improvements.
 
 ### **Metrics Description (HEART Framework)**  
 ![heartframe.png](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/heartframe.png)
 
-### **Metrics Collection** 
-using google analytics
+Using the HEART framework (Happiness, Engagement, Adoption, Retention, Task Success), the app evaluates key metrics for user satisfaction and goal achievement.
 
-![googlelytics.png](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/googlelytics.png)
+### **Metrics Collection**  
+Google Analytics tracks user behavior and app performance.  
+![googlelytics.png](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/googlelytics.png)  
+
 ---
 
 ## **F. API Documentation**
 
 ### **Purpose**  
-Document the Web APIs and cloud functions used by the app.
-API used for the app: https://www.edamam.com/ 
+This section documents the external Web APIs and backend Cloud Functions utilized by the app.
+
+### **API Used**  
+The Edamam API provides recipe suggestions based on user-input keywords and available ingredients.  
+[Edamam API](https://www.edamam.com/)  
 
 ### **API Endpoints**  
-![API1.png](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/API1.png)
-![API2.png](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/API2.png)
+Example API endpoints for retrieving recipes and nutrition data:  
+![API1.png](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/API1.png)  
+![API2.png](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/API2.png)  
 
 ### **Request and Response Formats**  
-*To be added*: Details of the expected request and response formats, including headers, parameters, and body content.
+*To be added*: This will include details of request headers, parameters, and JSON body content returned.
 
 ### **Authentication**  
-*To be added*: Description of the authentication mechanisms used, such as Firebase Authentication.
+*To be added*: Authentication mechanisms involve Firebase Authentication for secure access.
 
 ---
 
 ## **G. Backend Services**
 
 ### **Purpose**  
-Detail the configuration and usage of various backend services integrated into the app.
+This section explains the various backend services integrated into PowerPlate.
 
 ### **Authentication and Cloud Functions**  
+Firebase Authentication ensures secure user login and account management.  
 ![backendarch.png](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/backendarch.png)
 
 ### **Database Security**  
-*To be added*: Description of Firestore security rules and how they are set.
+*To be added*: Firestore security rules will define access control, ensuring user privacy and data integrity.
 
 ### **Metrics/Analytics**  
+Google Analytics integration enables the collection of user interaction data.  
 ![googlelytics2.png](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/googlelytics2.png)
-*To be added*: Explanation of how metrics are collected using backend services like Firebase Analytics.
+
+*To be added*: A detailed explanation of how user behavior data is collected and analyzed.
 
 ### **Remote Configuration**  
-*To be added*: Description of configurations controlled by Firebase Remote Config and their use cases.
+*To be added*: Firebase Remote Config allows dynamic app configuration without requiring updates, improving flexibility for user preferences.
+
+---

@@ -59,7 +59,11 @@ Describe the user experience flow, including navigation and interaction within t
 Detail the structure of the Firestore database used in the app.
 
 ### **Database Diagram**  
-*To be added*: Visual representation of Firestore collections and documents.
+![schema1.png](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/schema1.png)
+![schema2.png](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/schema2.png)
+![schema3.png](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/schema3.png)
+![schema4.png](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/schema4.png)
+![schema5.png](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/schema5.png)
 
 ### **Collections and Documents**  
 *To be added*: Description of each collection and the structure of its documents.

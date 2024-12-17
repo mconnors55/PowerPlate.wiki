@@ -107,16 +107,14 @@ API used for the app: https://www.edamam.com/
 ### **Purpose**  
 Detail the configuration and usage of various backend services integrated into the app.
 
-### **Authentication**  
-*To be added*: Configuration and usage of Firebase Authentication, including methods like email/password and third-party logins.
-
-### **Cloud Functions**  
-*To be added*: Overview of Cloud Functions, their triggers, functionality, and deployment process.
+### **Authentication and Cloud Functions**  
+![frontendarch.png](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/frontendarch.png)
 
 ### **Database Security**  
 *To be added*: Description of Firestore security rules and how they are set.
 
 ### **Metrics/Analytics**  
+![googlelytics2.png](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/googlelytics2.png)
 *To be added*: Explanation of how metrics are collected using backend services like Firebase Analytics.
 
 ### **Remote Configuration**  

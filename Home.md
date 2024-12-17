@@ -1,6 +1,6 @@
 # **PowerPlate**
 
-![Alt Text](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/Screenshot_2024-10-21_at_6.17.08_PM.png)
+![logo](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/Screenshot_2024-10-21_at_6.17.08_PM.png)
 
 ## **What is PowerPlate?**
 PowerPlate is an app designed to help users set and track their dietary goals, including calorie, protein, fat, and other nutritional targets. Users can log their meals and track progress toward their goals. The app also includes a recipe generator that uses AI to suggest recipes based on user-provided keywords.

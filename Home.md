@@ -82,10 +82,10 @@ Detail the structure of the Firestore database used in the app.
 Outline how app performance and user engagement are measured.
 
 ### **Metrics Description (HEART Framework)**  
-*To be added*: Metrics for happiness, engagement, adoption, retention, and task success.
+![heartframe.png](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/heartframe.png)
 
 ### **Metrics Collection**  
-*To be added*: Details on how metrics are tracked, such as using Google Analytics or Firebase Analytics.
+![googlelytics.png](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/googlelytics.png)
 
 ---
 

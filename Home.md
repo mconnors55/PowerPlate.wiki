@@ -98,7 +98,7 @@ PowerPlate’s Firestore database includes collections for users, meals, and rec
 - **Recipe Collection:** Includes fields like `recipeId` (String), `ingredients` (Array), and `instructions` (String).
 
 ### **JSON Schema**  
-*To be added*: Detailed JSON schema following the 305Soft standard.
+![json.png](https://github.com/mconnors55/PowerPlate/blob/main/assets/images/json.png)
 
 ---
 
